@@ -1,0 +1,4 @@
+package-as: OGSGQualityOfLife
+
+ignore:
+  - README.md

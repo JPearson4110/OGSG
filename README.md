@@ -12,7 +12,7 @@ Open it with `/ogsg`, the minimap addon compartment, Game Menu > Options > AddOn
 | Quality of Life | Warband Bank gold |
 
 ## Install
-1. Copy `OGSGQualityOfLife` into `World of Warcraft/_retail_/Interface/AddOns/`.
+1. Download the latest zip from the Releases page (or CurseForge) and extract the `OGSGQualityOfLife` folder into `World of Warcraft/_retail_/Interface/AddOns/`.
 2. Log in and type `/ogsg`.
 
 ## Unavailable options
@@ -87,7 +87,3 @@ Every module has a "Settings: Account-wide / This character" button in its heade
 
 Website: https://ellesmereui.com/ - Discord: https://discord.com/invite/FtCsUSC - Source: https://github.com/EllesmereGaming/EllesmereUI. See CREDITS.md.
 
-
----
-
-The addon lives in the `OGSGQualityOfLife` folder of this repository. To install it manually, copy that folder into `World of Warcraft/_retail_/Interface/AddOns/`.

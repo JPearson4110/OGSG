@@ -4,6 +4,7 @@
 ## Author: OGSG Quality of Life
 ## Version: 1.0.0
 ## Category: Interface Enhancements
+## X-Website: https://github.com/JPearson4110/OGSG
 ## IconTexture: Interface\Icons\Achievement_Dungeon_UtgardePinnacle_Heroic
 ## OptionalDeps: LibSharedMedia-3.0, SharedMedia, ElvUI, EllesmereUI, EllesmereUICooldownManager, EllesmereUIResourceBars, EllesmereUIQoL, Blizzard_CooldownViewer
 ## SavedVariables: OGSGQoLDB
