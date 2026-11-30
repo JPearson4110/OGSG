@@ -81,7 +81,7 @@ Every module has a "Settings: Account-wide / This character" button in its heade
 - The range bar has exactly three colours: in range, warning and out of range. The range text takes the colour of the block the target is in.
 
 - Fonts: the game's own fonts are always listed, plus every font LibSharedMedia provides (so ElvUI, EllesmereUI and other packs show up). Pickers and lists size themselves to their text.
-- The addon icon (Media/Icons/logo.tga) is used for the minimap button and the addon list.
+- The addon icon (Media/logo.tga) is used for the minimap button and the addon list.
 
 ## EllesmereUI
 

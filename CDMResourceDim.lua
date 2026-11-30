@@ -1,3 +1,4 @@
+do -- Module
 -------------------------------------------------------------------------------
 --  EllesmereUI_CDMResourceDim.lua
 --  Works with EllesmereUI Cooldown Manager (and the Blizzard Cooldown
@@ -1801,3 +1802,4 @@ mod = WF.Modules.Register({
     end,
     OnSlash = Slash,
 })
+end

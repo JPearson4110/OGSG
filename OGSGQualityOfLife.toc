@@ -12,20 +12,9 @@
 ## SavedVariablesPerCharacter: OGSGQoLCharDB
 ## AddonCompartmentFunc: OGSGQualityOfLife_OnCompartmentClick
 
-Core\Core.lua
-Core\Media.lua
-Core\CDM.lua
-Core\Conflicts.lua
-UI\Widgets.lua
-Modules\NoTargetAlert\Placement.lua
-Modules\NoTargetAlert\Targeting.lua
-Modules\NoTargetAlert\Distance.lua
-Modules\NoTargetAlert\Options.lua
-Modules\NoTargetAlert\Module.lua
-Modules\ResourceGlow\Glows.lua
-Modules\ResourceGlow\Module.lua
-Modules\CDMResourceDim\Module.lua
-Modules\QoL\Gossip.lua
-Modules\QoL\Bank.lua
-UI\Window.lua
-UI\Minimap.lua
+Core.lua
+UI.lua
+NoTargetAlert.lua
+ResourceGlow.lua
+CDMResourceDim.lua
+QoL.lua
